@@ -1,0 +1,13 @@
+{
+  "name": "HydroGaz24 - Hydraulik Poznań | Robert Kozka",
+  "description": "Profesjonalne usługi hydrauliczne, gazowe i grzewcze w Poznaniu i okolicach. Pogotowie hydrauliczne, montaż instalacji, naprawy i biały montaż. Doświadczenie od 1989 roku.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Usługi Hydrauliczne",
+    "Pogotowie Hydrauliczne",
+    "Instalacje Gazowe",
+    "Instalacje Grzewcze"
+  ]
+}

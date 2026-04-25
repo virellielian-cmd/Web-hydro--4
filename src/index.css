@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #102E6B;
+  --color-secondary: #1F66D1;
+  --color-light-blue: #A9D8F3;
+  --color-bg-light: #F4F8FC;
+  --color-surface: #FFFFFF;
+  --color-text-dark: #11243D;
+  --color-text-muted: #5E6B7A;
+  --color-border-soft: #DDE7F0;
+  --color-accent-water: #72C7F2;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  @keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans bg-bg-light text-text-dark antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white font-bold py-4 px-8 rounded-xl transition-all duration-300 hover:bg-secondary hover:shadow-lg active:scale-95 flex items-center justify-center gap-2;
+  }
+  .btn-secondary {
+    @apply bg-white text-primary border border-border-soft font-bold py-4 px-8 rounded-xl transition-all duration-300 hover:bg-bg-light hover:border-primary active:scale-95 flex items-center justify-center gap-2;
+  }
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+  .card-styled {
+    @apply bg-white rounded-2xl border border-border-soft shadow-sm;
+  }
+}
